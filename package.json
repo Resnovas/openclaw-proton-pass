@@ -44,7 +44,7 @@
     "@types/node": "^26.6.6",
     "@upstash/docs7": "^0.1.12",
     "@vitest/coverage-v8": "^4.1.12",
-    "effect": "^3.22.4",
+    "effect": "^3.22.5",
     "esbuild": "^0.28.2",
     "nx": "^24.0.6",
     "tsx": "^4.23.15",

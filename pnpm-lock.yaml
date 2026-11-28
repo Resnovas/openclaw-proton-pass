@@ -171,13 +171,13 @@ importers:
         version: 0.5.2(tsx@4.23.15)(typescript@5.9.3)
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@effect/vitest':
         specifier: ^0.30.1
-        version: 0.30.1(effect@3.22.4)(vitest@4.1.12)
+        version: 0.30.1(effect@3.22.5)(vitest@4.1.12)
       '@nx/js':
         specifier: ^24.0.6
         version: 24.0.6(@babel/traverse@7.29.8(supports-color@7.2.0))(nx@24.0.6)(supports-color@7.2.0)
@@ -197,8 +197,8 @@ importers:
         specifier: ^4.1.12
         version: 4.1.12(vitest@4.1.12)
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
@@ -227,20 +227,20 @@ importers:
         specifier: workspace:*
         version: link:../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/cli:
     dependencies:
       '@effect/cli':
         specifier: ^0.77.2
-        version: 0.77.2(@effect/platform@0.97.2(effect@3.22.4))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.77.2(@effect/platform@0.97.2(effect@3.22.5))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -254,17 +254,17 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/connect:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -284,17 +284,17 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/mcp-auth-proxy:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -308,20 +308,20 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/op:
     dependencies:
       '@effect/cli':
         specifier: ^0.77.2
-        version: 0.77.2(@effect/platform@0.97.2(effect@3.22.4))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.77.2(@effect/platform@0.97.2(effect@3.22.5))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -338,17 +338,17 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/pass-run:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -359,17 +359,17 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   apps/resolver:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@effect/platform-node':
         specifier: ^0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../../libs/config
@@ -383,32 +383,32 @@ importers:
         specifier: workspace:*
         version: link:../../libs/telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/config:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@resnovas/opp-domain':
         specifier: workspace:*
         version: link:../domain
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/domain:
     dependencies:
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/onepassword-compat:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../config
@@ -422,20 +422,20 @@ importers:
         specifier: workspace:*
         version: link:../telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/onepassword-contract:
     dependencies:
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/pass-cli:
     dependencies:
       '@effect/platform':
         specifier: ^0.97.2
-        version: 0.97.2(effect@3.22.4)
+        version: 0.97.2(effect@3.22.5)
       '@resnovas/opp-config':
         specifier: workspace:*
         version: link:../config
@@ -446,8 +446,8 @@ importers:
         specifier: workspace:*
         version: link:../telemetry
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
 
   libs/telemetry:
     dependencies:
@@ -455,8 +455,8 @@ importers:
         specifier: workspace:*
         version: link:../config
       effect:
-        specifier: ^3.22.4
-        version: 3.22.4
+        specifier: ^3.22.5
+        version: 3.22.5
       posthog-node:
         specifier: ^5.74.0
         version: 5.74.0
@@ -2005,8 +2005,8 @@ packages:
   eastasianwidth@0.2.0:
     resolution: {integrity: sha512-I88TYZWc9XiYHRQ4/3c5rjjfgkjhLyW2luGIheGERbNQ6OY7yTybanSpDXZa8y7VUP9YmDcYa+eyq4ca7iLqWA==}
 
-  effect@3.22.4:
-    resolution: {integrity: sha512-RNshu7AXVxxDh6aS4lothhJ+QoZ4xSykbWNaaVdvDN72RMyVwhCGdALkyl1TbEydgAmRIdD1eTyJqBUGwSBGDA==}
+  effect@3.22.5:
+    resolution: {integrity: sha512-AdIU4llI19BzhJ4xUBZix7kS8oiYSlCsJ61j3UM3UyJw9ecDrsrrweDFm/Ku1nHbJWMLoynK+1Me4it3Zkmjpw==}
 
   ejs@5.0.1:
     resolution: {integrity: sha512-COqBPFMxuPTPspXl2DkVYaDS3HtrD1GpzOGkNTJ1IYkifq/r9h8SVEFrjA3D9/VJGOEoMQcrlhpntcSUrM8k6A==}
@@ -3781,23 +3781,23 @@ snapshots:
       fast-wrap-ansi: 0.2.0
       sisteransi: 1.0.5
 
-  '@effect/cli@0.77.2(@effect/platform@0.97.2(effect@3.22.4))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)':
+  '@effect/cli@0.77.2(@effect/platform@0.97.2(effect@3.22.5))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4)
-      '@effect/printer-ansi': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
+      '@effect/printer-ansi': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
+      effect: 3.22.5
       ini: 4.1.3
       toml: 4.3.0
       yaml: 2.9.1
 
-  '@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)':
+  '@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/workflow': 0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/workflow': 0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      effect: 3.22.5
       kubernetes-types: 1.30.0
 
   '@effect/docgen@0.5.2(tsx@4.23.15)(typescript@5.9.3)':
@@ -3809,10 +3809,10 @@ snapshots:
       tsx: 4.23.15
       typescript: 5.9.3
 
-  '@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)':
+  '@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      effect: 3.22.5
       uuid: 11.1.1
 
   '@effect/markdown-toc@0.1.0':
@@ -3830,28 +3830,28 @@ snapshots:
       repeat-string: 1.6.1
       strip-color: 0.1.0
 
-  '@effect/platform-node-shared@0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)':
+  '@effect/platform-node-shared@0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/cluster': 0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
+      '@effect/cluster': 0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
       '@parcel/watcher': 2.6.0
-      effect: 3.22.4
+      effect: 3.22.5
       multipasta: 0.2.9
       ws: 8.21.3
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)':
+  '@effect/platform-node@0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/cluster': 0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      '@effect/platform-node-shared': 0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/cluster': 0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      '@effect/platform-node-shared': 0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      effect: 3.22.5
       mime: 3.0.0
       undici: 7.29.1
       ws: 8.21.3
@@ -3859,52 +3859,52 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform@0.97.2(effect@3.22.4)':
+  '@effect/platform@0.97.2(effect@3.22.5)':
     dependencies:
-      effect: 3.22.4
+      effect: 3.22.5
       find-my-way-ts: 0.1.6
       msgpackr: 1.12.1
       multipasta: 0.2.8
 
-  '@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4)':
+  '@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4)
-      '@effect/typeclass': 0.41.0(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
+      '@effect/typeclass': 0.41.0(effect@3.22.5)
+      effect: 3.22.5
 
-  '@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.4))(effect@3.22.4)':
+  '@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/typeclass': 0.41.0(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/typeclass': 0.41.0(effect@3.22.5)
+      effect: 3.22.5
 
-  '@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)':
+  '@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      effect: 3.22.5
       msgpackr: 1.12.1
 
-  '@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)':
+  '@effect/sql@0.52.2(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/experimental': 0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/experimental': 0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      effect: 3.22.5
       uuid: 11.1.1
 
-  '@effect/typeclass@0.41.0(effect@3.22.4)':
+  '@effect/typeclass@0.41.0(effect@3.22.5)':
     dependencies:
-      effect: 3.22.4
+      effect: 3.22.5
 
-  '@effect/vitest@0.30.1(effect@3.22.4)(vitest@4.1.12)':
+  '@effect/vitest@0.30.1(effect@3.22.5)(vitest@4.1.12)':
     dependencies:
-      effect: 3.22.4
+      effect: 3.22.5
       vitest: 4.1.12(@types/node@26.6.6)(@vitest/coverage-v8@4.1.12)(vite@7.3.8(@types/node@26.6.6)(tsx@4.23.15)(yaml@2.9.1))
 
-  '@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(@effect/platform@0.97.2(effect@3.22.4))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4))(effect@3.22.4)':
+  '@effect/workflow@0.19.1(@effect/experimental@0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.2(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
     dependencies:
-      '@effect/experimental': 0.61.2(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      '@effect/platform': 0.97.2(effect@3.22.4)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.4))(effect@3.22.4)
-      effect: 3.22.4
+      '@effect/experimental': 0.61.2(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.2(effect@3.22.5)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.2(effect@3.22.5))(effect@3.22.5)
+      effect: 3.22.5
 
   '@emnapi/core@1.4.5':
     dependencies:
@@ -4646,7 +4646,7 @@ snapshots:
 
   eastasianwidth@0.2.0: {}
 
-  effect@3.22.4:
+  effect@3.22.5:
     dependencies:
       '@standard-schema/spec': 1.1.0
       fast-check: 3.23.2

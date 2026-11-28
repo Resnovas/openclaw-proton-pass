@@ -13,7 +13,7 @@
     "@resnovas/opp-domain": "workspace:*",
     "@resnovas/opp-pass-cli": "workspace:*",
     "@resnovas/opp-telemetry": "workspace:*",
-    "effect": "^3.22.4"
+    "effect": "^3.22.5"
   },
   "homepage": "https://github.com/Resnovas/openclaw-proton-pass"
 }
