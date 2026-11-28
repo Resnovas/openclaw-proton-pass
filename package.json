@@ -41,7 +41,7 @@
     "@nx/js": "^24.0.6",
     "@resnovas/opp-domain": "workspace:*",
     "@resnovas/opp-telemetry": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.7",
     "@upstash/docs7": "^0.1.12",
     "@vitest/coverage-v8": "^4.1.12",
     "effect": "^3.22.4",
