@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@resnovas/opp-config": "workspace:*",
-    "effect": "^3.22.4",
+    "effect": "^3.22.5",
     "posthog-node": "^5.74.0"
   },
   "homepage": "https://github.com/Resnovas/openclaw-proton-pass"
