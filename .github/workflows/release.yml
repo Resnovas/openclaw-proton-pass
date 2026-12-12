@@ -342,7 +342,7 @@ jobs:
       # Business plan feature. A repository without it still releases.
       - name: Record the release in Linear
         if: ${{ env.HAS_LINEAR == 'true' }}
-        uses: linear/linear-release-action@dd4fc407f860b9460d2cf0b3fb1edd8985cf443f # v0
+        uses: linear/linear-release-action@7c338db3f9f3930c39ad7931e80ff25d4271ba92 # v0
         with:
           access_key: ${{ secrets.LINEAR_ACCESS_KEY }}
           command: sync
@@ -355,7 +355,7 @@ jobs:
 
       - name: Complete the Linear release
         if: ${{ !inputs.dry_run && env.HAS_LINEAR == 'true' }}
-        uses: linear/linear-release-action@dd4fc407f860b9460d2cf0b3fb1edd8985cf443f # v0
+        uses: linear/linear-release-action@7c338db3f9f3930c39ad7931e80ff25d4271ba92 # v0
         with:
           access_key: ${{ secrets.LINEAR_ACCESS_KEY }}
           command: complete
